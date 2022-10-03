@@ -1,0 +1,1 @@
+Time complexity is a function that gives us the relation about how the time grows as the number of input grows
