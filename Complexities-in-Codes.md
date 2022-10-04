@@ -18,3 +18,14 @@ Time complexity is a function that gives us the relation about how the time grow
 
 ### Auxiliary Space
 It is extra space used by algorithm
+
+
+## Recurrence Relation
+In mathematics, a recurrence relation is an equation according to which the nth term of a sequence of numbers is equal to some combination of the previous terms.
+
+### Types of Recursion
+> Linear  
+  for example - F(n)=F(n-1)+F(n-2)
+
+> Divide and Conquer
+  for example - F(n)=F(n/2)+O(1)
