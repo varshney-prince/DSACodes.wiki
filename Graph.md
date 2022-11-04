@@ -1,0 +1,11 @@
+It is a network of nodes
+
+![](https://media.geeksforgeeks.org/wp-content/uploads/20200630111809/graph18.jpg)
+
+![graph1](https://user-images.githubusercontent.com/62497419/199894614-24956eec-0fbc-4100-a2e0-4c96d337f50b.jpg)
+
+![graph2](https://user-images.githubusercontent.com/62497419/199894668-6d33c40a-07df-4382-a657-ba71f12f6ce9.jpg)
+
+## Storing a graph
+1. Adjacency List - Array of ArrayList
+2. Adjacency Matrix - 2D matrix
