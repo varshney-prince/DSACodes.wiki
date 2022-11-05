@@ -9,3 +9,9 @@ It is a network of nodes
 ## Storing a graph
 1. Adjacency List - Array of ArrayList
 2. Adjacency Matrix - 2D matrix
+
+## Application of graph
+1. Maps (Shortest Path)
+2. Social Media
+3. Delivery network (Shortest cyclic route)
+4. Routing
