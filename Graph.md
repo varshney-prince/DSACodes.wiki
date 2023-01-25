@@ -17,4 +17,60 @@ It is a network of nodes
 4. Routing
 
 ## Depth first Search (DFS)
-![](https://codeforces.com/predownloaded/8d/be/8dbe5d89e58b67f3d8e4d8e0e8eb3358ba921b28.png)
+![](https://www.codesdope.com/staticroot/images/algorithm/dfs.gif)
+
+ ```java
+  public static void dfs(ArrayList<Edge>[] graph ){
+        boolean vis[] = new boolean[graph.length];
+        for(int i=0;i<graph.length;i++){
+            if(!vis[i]){
+                bfsUtil(graph, vis);
+            }
+        }
+    }
+
+    public static void dfsUtil(ArrayList<Edge>[] graph , int curr, boolean[] vis){
+        System.out.print(curr+" ");
+        vis[curr]=true;
+
+        for(int i=0;i<graph[curr].size();i++){
+            Edge e =graph[curr].get(i);
+            if(!vis[e.des]){
+                dfsUtil(graph,e.des,vis);
+            }
+        }
+    }
+```
+
+## BFS
+![](https://www.codesdope.com/staticroot/images/algorithm/bfs.gif)
+
+```java
+   public static void bfs(ArrayList<Edge>[] graph){
+        boolean vis[] = new boolean[graph.length];
+        for(int i=0;i<graph.length;i++){
+            if(!vis[i]){
+                bfsUtil(graph, vis);
+            }
+        }
+    }
+
+    public static void bfsUtil(ArrayList<Edge>[] graph,boolean[] vis){
+        Queue<Integer> q = new LinkedList<>();
+        
+        q.add(0);
+
+        while(!q.isEmpty()){
+            int curr = q.remove();
+            if(!vis[curr]){
+                System.out.println(curr);
+                vis[curr]=true;
+                for(int i=0;i<graph[curr].size();i++){
+                    Edge e = graph[curr].get(i);
+                    q.add(e.des);
+                }
+            }
+        }
+
+    }
+```
