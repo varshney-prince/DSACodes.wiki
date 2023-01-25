@@ -15,3 +15,6 @@ It is a network of nodes
 2. Social Media
 3. Delivery network (Shortest cyclic route)
 4. Routing
+
+## Depth first Search (DFS)
+![](https://codeforces.com/predownloaded/8d/be/8dbe5d89e58b67f3d8e4d8e0e8eb3358ba921b28.png)
