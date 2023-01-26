@@ -1,6 +1,6 @@
 It is a network of nodes
 
-![](https://media.geeksforgeeks.org/wp-content/uploads/20200630111809/graph18.jpg)
+![](https://cdn-media-1.freecodecamp.org/images/9KFiyFYi9bMktsJkMKLKaeJl31heUN9A-xrr)
 
 ![graph1](https://user-images.githubusercontent.com/62497419/199894614-24956eec-0fbc-4100-a2e0-4c96d337f50b.jpg)
 
