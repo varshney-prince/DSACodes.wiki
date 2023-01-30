@@ -10,6 +10,8 @@ It is a network of nodes
 1. Adjacency List - Array of ArrayList
 2. Adjacency Matrix - 2D matrix
 
+![](https://i.ytimg.com/vi/4R7chuhzq7k/maxresdefault.jpg)
+
 ## Application of graph
 1. Maps (Shortest Path)
 2. Social Media
