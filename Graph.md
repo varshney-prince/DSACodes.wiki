@@ -18,6 +18,8 @@ It is a network of nodes
 3. Delivery network (Shortest cyclic route)
 4. Routing
 
+## Questions
+[Questions List](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/)
 ## Depth first Search (DFS)
 ![](https://www.codesdope.com/staticroot/images/algorithm/dfs.gif)
 
