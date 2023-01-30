@@ -74,3 +74,75 @@ It is a network of nodes
 
     }
 ```
+## Cycle Detection
+![](https://inginious.org/course/competitive-programming/graphs-dfs/tree.gif)
+```java
+  public static boolean detectCycle(ArrayList<Edge>[] graph){
+        boolean vis[] = new boolean[graph.length];
+        for(int i=0;i<graph.length;i++){
+            if(!vis[i]){
+                if(detectCycleUtil(graph, vis, i, -1)){
+                    return true;
+                }
+            }
+        }
+
+        return false;
+
+    }
+    public static boolean detectCycleUtil(ArrayList<Edge>[] graph , boolean[] vis,int curr,int parent ){
+
+        vis[curr]=true;
+        for(int i=0;i<graph[curr].size();i++){
+            Edge e =graph[curr].get(i);
+            if(!vis[e.des] && detectCycleUtil(graph, vis, e.des, curr)){
+                return true;
+            }
+            else if(vis[e.des] && e.des!=parent){
+                return true;
+            }
+
+        }
+
+        return false;
+
+    }
+```
+
+## Bipartite graph
+```java
+  public static boolean isBipartite(ArrayList<Edge>[] graph){
+        int[] col = new int[graph.length];
+
+        for(int i=0;i<col.length;i++){
+            col[i]=-1;
+        }
+
+        Queue<Integer> q = new LinkedList<>();
+
+        for(int i=0 ; i<graph.length;i++){
+            if(col[i]==-1){
+                q.add(i);
+                col[i]=0;
+                while(!q.isEmpty()){
+                    int curr = q.remove();
+                    for(int j=0;j<graph[curr].size();j++){
+                        Edge e =graph[curr].get(j);
+
+                        if(col[e.des]==-1){
+                            int nextCol=col[curr]==0?1:0;
+                            col[e.des]=nextCol;
+                            q.add(e.des);
+                        }
+                        else if(col[e.des]==col[curr]){
+                            return false;
+                        }
+                    }
+                }
+            }
+        }
+
+        return true;
+
+    }
+```
