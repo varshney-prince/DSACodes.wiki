@@ -43,6 +43,10 @@ It is a network of nodes
         }
     }
 ```
+### Applications of Depth First Search
+* Detecting cycle in a graph , Path Finding , Topological Sorting , To test if a graph is bipartite , Finding Strongly Connected Components of a graph 
+* Web crawlers: Depth-first search can be used in the implementation of web crawlers to explore the links on a website.
+* Model checking: Depth-first search can be used in model checking, which is the process of checking that a model of a system meets a certain set of properties
 
 ## BFS
 ![](https://www.codesdope.com/staticroot/images/algorithm/bfs.gif)
