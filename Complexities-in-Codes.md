@@ -1,31 +1,14 @@
-## Time Complexity
-Time complexity is a function that gives us the relation about how the time grows as the number of input grows
 
-### Big oh 
-* It is the lower bound
-* It simply means that the relationship does not go beyound that time`
+Complexity analysis, also known as algorithm analysis, is a fundamental concept in computer science and data structures and algorithms (DSA). It involves evaluating the efficiency and performance characteristics of an algorithm or data structure.
 
-### Big Omega
-* It is the lower bound
-* It means that your code take at least that time
+The goal of complexity analysis is to understand how the execution time or space requirements of an algorithm or data structure scale as the input size increases. This understanding allows us to make informed decisions about which algorithm or data structure to use in a given situation, based on factors such as time and space constraints.
 
-### Big Theta
-* It is tight bound which include both upper and lower bound
+## There are two primary aspects of complexity analysis:
 
-## Space Complexity
-* Space complexity of an algorithm is the total space taken by an algorithm with respect to input size
-* Space complexity include both Auxillary space and space used by input
+### Time Complexity:
+Time complexity measures the amount of time taken by an algorithm to run as a function of the input size. It helps us understand how the running time grows relative to the input. Time complexity is usually expressed using the big O notation, which provides an upper bound on the growth rate of the algorithm. For example, an algorithm with a time complexity of O(n^2) means that the running time grows quadratically with the input size.
 
-### Auxiliary Space
-It is extra space used by algorithm
+### Space Complexity: 
+Space complexity measures the amount of memory or space required by an algorithm or data structure as a function of the input size. It helps us understand how the space requirements grow relative to the input. Similar to time complexity, space complexity is also expressed using the big O notation. For example, an algorithm with a space complexity of O(n) means that the space requirements grow linearly with the input size.
 
-
-## Recurrence Relation
-In mathematics, a recurrence relation is an equation according to which the nth term of a sequence of numbers is equal to some combination of the previous terms.
-
-### Types of Recursion
-> Linear  
-  for example - F(n)=F(n-1)+F(n-2)
-
-> Divide and Conquer
-  for example - F(n)=F(n/2)+O(1)
+By analyzing the time and space complexity of algorithms and data structures, we can compare their efficiency, identify potential bottlenecks, and choose the most appropriate solution for a given problem. Complexity analysis provides a theoretical framework for reasoning about the efficiency and scalability of algorithms and data structures, enabling us to design efficient and optimized solutions.
